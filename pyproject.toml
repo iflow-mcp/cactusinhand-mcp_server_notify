@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-notify"
+name = "iflow-mcp_cactusinhand_mcp-server-notify"
 version = "0.1.0"
 description = "MCP Server for system notifications with sound"
 requires-python = ">=3.10"
